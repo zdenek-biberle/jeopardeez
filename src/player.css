@@ -1,0 +1,92 @@
+html, body {
+  margin: 0;
+  padding: 0;
+  height: 100%;
+  background: rgb(38, 38, 38);
+  color: white;
+  /*font-family: sans-serif;*/
+}
+
+#root {
+  height: 100vh;
+  display: grid;
+  grid-template-rows: 8% 1fr;
+  overflow: hidden;
+}
+
+
+/* -------------------------------
+   1. Score Table (top 10%)
+-------------------------------- */
+.teams {
+  width: 100%;
+  text-align: center;
+  table-layout: fixed;
+  font-size: 3vmin;
+  background: black;
+}
+
+.teams th, .teams td {
+  padding: 0.5em;
+}
+
+/* -------------------------------
+   2. Main Content Area
+-------------------------------- */
+.main-content {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  padding: 1vh 2vw;
+  box-sizing: border-box;
+}
+
+/* -------------------------------
+   Visual (centered-ish)
+-------------------------------- */
+.visual {
+  flex: 0 0 auto;
+  min-height: 0;
+  overflow: auto;
+  text-align: center;
+  font-size: 3vmin;
+  margin-top: 10%;
+  transform: translateY(-10%);
+}
+
+.visual p {
+    margin: 1vmin;
+}
+
+.visual p.big-text {
+  font-size: 5vmin;
+}
+
+/* -------------------------------
+   Media (image, video, audio)
+-------------------------------- */
+/* media container gets leftover space, max 50% */
+.media-container {
+  flex: 1 1 auto;
+  max-height: 50vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 0;
+}
+
+/* media content fits container while preserving aspect */
+.media {
+  max-height: 100%;
+  max-width: 100%;
+  object-fit: contain;
+}
+
+/* audio behaves differently */
+.media-audio {
+  max-height: none;
+  height: auto;
+  width: 100%;
+  margin-top: auto;
+}

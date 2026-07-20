@@ -1,0 +1,43 @@
+.hangman-letter {
+    display: inline-block;
+    border: 1px solid #a3a3a3;
+    padding: 1vmin;
+    margin: 1vmin;
+    width: 6vmin;
+    text-align: center;
+    /*font-size: 1.5em;*/
+    font-size: 5vmin;
+}
+
+.hangman-letter.hidden {
+  color: transparent;
+}
+
+.hangman-letter.space {
+    border: none !important;
+}
+
+.hangman-visual p.letters {
+    margin-top: 4vmin;
+}
+
+.board-visual {
+  table-layout: fixed;
+  width: 100%;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+.board-visual th,
+.board-visual td {
+  width: auto;            /* not required, can be omitted */
+  padding: 1vmin;
+  border: 2px solid rgb(31, 31, 31);
+  font-size: 3vmin;
+  word-wrap: break-word;
+}
+
+.board-visual td.used {
+  background-color: #080808;
+  color: #888;
+}
